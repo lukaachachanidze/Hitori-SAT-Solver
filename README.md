@@ -10,4 +10,12 @@ Hitori is puzzle played on grid of numbers. The goal is to shade some cells s.t:
  ## Project goal
  the program will read Hitori puzzle, convert it into SAT problem, use Glucose solver
  and display the result
- 
+ ## testing
+ I tested program with several hitori puzzles
+
+- example.in: Small 3x3 puzzle. Solver finds a solution
+- example4X4.in: Larger 4x4 puzzle with repeated numbers. Solver finds a solution.
+- noduplicates.in: 3x3 puzzle without repeated numbers. Solver finds a valid solution (one of them).
+- notsat.in: 2x2 puzzle with all numbers equal to 1. The solver reports that no solution exists.
+
+All four tests gave the expected SAT or UNSAT results.
