@@ -7,7 +7,7 @@ Hitori is puzzle played on grid of numbers. The goal is to shade some cells s.t:
 1. No number appears twice in any row or column among unshaded cells
 2. shaded cells cannot be horizontaly or vertically adjacent
 3. All unshaded cells remain connected.
- ## Project goal
+## Project goal
  the program will read Hitori puzzle, convert it into SAT problem, use Glucose solver
  and display the result
 
@@ -93,7 +93,7 @@ For example:
     2 3 1
     3 2 2
 
- ## testing
+## testing
  I tested program with several hitori puzzles
 
 - example.in: Small 3x3 puzzle. Solver finds a solution
@@ -103,18 +103,18 @@ For example:
 - example6X6.in: 6x6 puzzle with repeated numbers. Solver finds a solution
 - example8X8.in: 8x8 puzzle with repeated numbers. Solver finds a solution
 
-All four tests gave the expected SAT or UNSAT results
+All six tests gave the expected SAT or UNSAT results
 
 ## Experiments
 
 I tested program on different puzzle sizes from 2x2 to 8x8. I used time command in ubuntu to measure how long Glucose takes
 
-2x2: UNSAT, 59 clauses, 0.020s
-3x3: SAT, 240 clauses, 0.023s
-3x3 without duplicates: SAT, 238 clauses, 0.025s
-4x4: SAT, 711 clauses, 0.025s
-6x6: SAT, 3397 clauses, 0.044s
-8x8: SAT, 10521 clauses, 0.059s
+- 2x2: UNSAT, 59 clauses, 0.020s
+- 3x3: SAT, 240 clauses, 0.023s
+- 3x3 without duplicates: SAT, 238 clauses, 0.025s
+- 4x4: SAT, 711 clauses, 0.025s
+- 6x6: SAT, 3397 clauses, 0.044s
+- 8x8: SAT, 10521 clauses, 0.059s
 
 All of them were solved quite fast. Bigger puzzles had more clauses but even 8x8 puzzle took less than 0.1 seconds
 
