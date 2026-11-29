@@ -102,8 +102,9 @@ For example:
 - notsat.in: 2x2 puzzle with all numbers equal to 1. The solver reports that no solution exists
 - example6X6.in: 6x6 puzzle with repeated numbers. Solver finds a solution
 - example8X8.in: 8x8 puzzle with repeated numbers. Solver finds a solution
+- example10X10.in: 10X10 puzzle with repeared numbers. Solver finds a solution
 
-All six tests gave the expected SAT or UNSAT results
+All seven tests gave the expected SAT or UNSAT results
 
 ## Experiments
 
@@ -115,7 +116,9 @@ I tested program on different puzzle sizes from 2x2 to 8x8. I used time command 
 - 4x4: SAT, 711 clauses, 0.025s
 - 6x6: SAT, 3397 clauses, 0.044s
 - 8x8: SAT, 10521 clauses, 0.059s
+- 10x10: SAT, 25441 clauses, 0.167s
 
-All of them were solved quite fast. Bigger puzzles had more clauses but even 8x8 puzzle took less than 0.1 seconds
+All of them were solved quite fast. Bigger puzzles had more clauses but even the 10x10 puzzle took less than 0.2 seconds
 
-I haven't found a satisfiable puzzle that takes 10 seconds yet
+I tried puzzles from 2x2 up to 10x10 to find harder instance. I haven't found satisfiable puzzle that takes at least 10 seconds yet. The largest one I tested was 10x10 and it took 0.167 seconds
+
