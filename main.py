@@ -142,17 +142,12 @@ with open("output.cnf","w") as file:
         file.write("0\n")
 print("cnf file created")
 
+if sys.platform == "win32":
+    command = ["wsl", "glucose", "-model", "output.cnf"]
+else:
+    command = ["glucose", "-model", "output.cnf"]
 
-
-result = subprocess.run(
-    ["wsl", "bash", "-c", "$HOME/glucose/simp/glucose -model output.cnf"],   #as i write on windows and i use wsl
-    capture_output=True,
-    text=True
-)
-
-
-
-
+result = subprocess.run(command, capture_output=True, text=True)
 
 black_cells = []
 
